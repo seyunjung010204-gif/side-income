@@ -27,7 +27,7 @@ IT·프로그래밍 > 웹사이트 신규 제작 > 랜딩페이지
 - 네이버 검색 등록(서치어드바이저)까지 안내해 드립니다
 
 ### 데모
-👉 https://sodam-landing-demo.vercel.app
+👉 https://sand-garden-sample.vercel.app (모래정원 베이크하우스, 가상의 가게)
 
 ### 작업 순서
 1. 가게 이름, 소개, 메뉴/서비스, 사진, 연락처를 보내주세요
