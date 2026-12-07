@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>결 헤어 · GYEOL HAIR</title>
+<meta name="description" content="포트폴리오용 가상 미용실 홈페이지 샘플입니다.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&display=swap">
+<style>
+:root{--bg:#141313;--panel:#1d1b1a;--ink:#f3eee8;--muted:#a9a19a;--gold:#c8a87a;--line:#2e2a27}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Pretendard,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;word-break:keep-all}
+a{color:inherit;text-decoration:none}
+.serif{font-family:"Cormorant Garamond",serif;letter-spacing:.02em}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.sample{background:var(--gold);color:#1b1612;text-align:center;font-size:13px;padding:7px 12px;font-weight:600}
+header{position:sticky;top:0;z-index:10;background:rgba(20,19,19,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:70px}
+.logo{font-size:1.7rem;font-weight:600}
+.logo small{font-family:Pretendard;font-size:.75rem;color:var(--muted);margin-left:8px;letter-spacing:.2em}
+nav a{margin-left:26px;color:var(--muted);font-size:.93rem}
+nav a:hover{color:var(--gold)}
+.btn{display:inline-block;padding:14px 28px;border:1px solid var(--gold);color:var(--gold);font-weight:600;letter-spacing:.04em;cursor:pointer;background:none;font-family:inherit;font-size:.98rem}
+.btn.fill{background:var(--gold);color:#16120f}
+.hero{min-height:78vh;display:grid;align-items:center;background:
+  radial-gradient(ellipse at 75% 40%,rgba(200,168,122,.28),transparent 55%),
+  linear-gradient(120deg,#141313 40%,#2a2420);position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-8%;top:10%;width:46%;aspect-ratio:3/4;border-radius:240px 240px 0 0;
+  background:linear-gradient(160deg,#5a4a3c,#2b2420 70%);opacity:.85}
+.hero .wrap{position:relative;z-index:1}
+.hero .k{color:var(--gold);letter-spacing:.3em;font-size:.82rem}
+.hero h1{font-size:clamp(2.4rem,6vw,4.6rem);line-height:1.12;margin:18px 0 22px;font-weight:600}
+.hero p{color:var(--muted);max-width:440px;margin-bottom:34px}
+section{padding:96px 0}
+.head{display:flex;justify-content:space-between;align-items:end;margin-bottom:40px;gap:20px;flex-wrap:wrap}
+.head .k{color:var(--gold);letter-spacing:.3em;font-size:.8rem}
+h2{font-size:clamp(1.8rem,3.6vw,2.6rem);font-weight:600;margin-top:6px}
+.head p{color:var(--muted);max-width:360px}
+.styles{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.style{aspect-ratio:3/4;border-radius:4px;position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:18px}
+.style:nth-child(1){background:linear-gradient(170deg,#6b5646,#2a221d)}
+.style:nth-child(2){background:linear-gradient(170deg,#8a7a68,#2c2621)}
+.style:nth-child(3){background:linear-gradient(170deg,#4d4540,#1e1b19)}
+.style:nth-child(4){background:linear-gradient(170deg,#a08466,#33281f)}
+.style b{display:block;font-size:1.05rem}
+.style span{font-size:.85rem;color:#d8cfc6}
+.menu{display:grid;grid-template-columns:1fr 1fr;gap:10px 60px}
+.cat{grid-column:1/-1;color:var(--gold);letter-spacing:.2em;font-size:.82rem;margin-top:26px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.cat:first-child{margin-top:0}
+.item{display:flex;justify-content:space-between;gap:14px;padding:14px 0;border-bottom:1px dashed var(--line)}
+.item small{display:block;color:var(--muted);font-size:.85rem}
+.item em{font-style:normal;color:var(--gold);white-space:nowrap;font-weight:600}
+.designers{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.d{background:var(--panel);border:1px solid var(--line);padding:28px;border-radius:4px}
+.d .ph{width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,#c8a87a,#5a4a3c);margin-bottom:16px}
+.d h3{font-size:1.15rem}
+.d p{color:var(--muted);font-size:.92rem}
+.d .tag{display:inline-block;margin-top:12px;margin-right:6px;font-size:.78rem;border:1px solid var(--line);padding:3px 10px;color:var(--gold)}
+.slots{background:var(--panel);border:1px solid var(--line);padding:34px;border-radius:4px}
+.days{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin:18px 0}
+.day{flex:none;width:68px;padding:10px 0;text-align:center;border:1px solid var(--line);cursor:pointer;background:none;color:var(--ink);font-family:inherit}
+.day small{display:block;color:var(--muted);font-size:.75rem}
+.day.on{border-color:var(--gold);color:var(--gold)}
+.day:disabled{opacity:.3;cursor:not-allowed}
+.times{display:flex;flex-wrap:wrap;gap:8px}
+.time{padding:9px 16px;border:1px solid var(--line);font-size:.9rem;color:var(--muted)}
+.time.open{border-color:var(--gold);color:var(--ink)}
+.time.full{text-decoration:line-through;opacity:.4}
+.slots .note{color:var(--muted);font-size:.85rem;margin-top:18px}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+dl{display:grid;grid-template-columns:90px 1fr;gap:12px}
+dt{color:var(--gold);font-size:.9rem}
+.map{min-height:260px;background:var(--panel);border:1px solid var(--line);display:grid;place-items:center;color:var(--muted);text-align:center;border-radius:4px}
+footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+@media(max-width:820px){nav{display:none}.styles{grid-template-columns:1fr 1fr}.menu,.info{grid-template-columns:1fr}.designers{grid-template-columns:1fr}.hero::after{width:70%;right:-30%;opacity:.45}section{padding:70px 0}}
+</style>
+</head>
+<body>
+<div class="sample">SAMPLE · 포트폴리오용 가상 사이트입니다. 실제로 영업하는 매장이 아니에요.</div>
+<header><div class="wrap">
+  <a class="logo serif" href="#top">GYEOL<small>결 헤어</small></a>
+  <nav><a href="#style">스타일</a><a href="#menu">가격</a><a href="#designer">디자이너</a><a href="#book">예약</a><a href="#visit">오시는 길</a></nav>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+  <div class="k serif">HAIR STUDIO · SINCE 2021</div>
+  <h1 class="serif">머리카락의 결대로,<br>오래 예쁜 스타일</h1>
+  <p>상담 20분, 시술은 한 사람씩. 집에서 말려도 같은 모양이 나오는 커트를 합니다.</p>
+  <a class="btn fill" href="#book">빈 시간 확인하기</a>
+</div></section>
+
+<section id="style"><div class="wrap">
+  <div class="head"><div><div class="k serif">SIGNATURE STYLE</div><h2>자주 찾으시는 스타일</h2></div><p>실제 사이트에는 매장에서 직접 촬영한 시술 사진이 들어갑니다.</p></div>
+  <div class="styles">
+    <div class="style"><div><b>레이어드 컷</b><span>가벼운 움직임</span></div></div>
+    <div class="style"><div><b>빌드 펌</b><span>자연스러운 볼륨</span></div></div>
+    <div class="style"><div><b>남성 투블럭</b><span>정리된 옆머리</span></div></div>
+    <div class="style"><div><b>브라운 염색</b><span>톤 다운 컬러</span></div></div>
+  </div>
+</div></section>
+
+<section id="menu" style="background:var(--panel)"><div class="wrap">
+  <div class="head"><div><div class="k serif">PRICE</div><h2>가격 안내</h2></div><p>기장, 모량에 따라 달라질 수 있어 상담 후 확정됩니다. (샘플용 예시 가격)</p></div>
+  <div class="menu" id="menu-list"></div>
+</div></section>
+
+<section id="designer"><div class="wrap">
+  <div class="head"><div><div class="k serif">DESIGNER</div><h2>디자이너</h2></div><p>샘플용 가상 인물입니다.</p></div>
+  <div class="designers">
+    <div class="d"><div class="ph"></div><h3>하윤 원장</h3><p>커트와 레이어드 스타일을 가장 좋아합니다.</p><span class="tag">커트</span><span class="tag">레이어드</span></div>
+    <div class="d"><div class="ph"></div><h3>도현 실장</h3><p>손상 적은 펌과 볼륨 스타일 담당.</p><span class="tag">펌</span><span class="tag">남성 커트</span></div>
+    <div class="d"><div class="ph"></div><h3>서아 디자이너</h3><p>톤 다운, 뿌리 염색 등 컬러 전문.</p><span class="tag">염색</span><span class="tag">클리닉</span></div>
+  </div>
+</div></section>
+
+<section id="book" style="padding-top:0"><div class="wrap">
+  <div class="slots">
+    <div class="k serif" style="color:var(--gold);letter-spacing:.3em;font-size:.8rem">AVAILABILITY</div>
+    <h2>이번 주 빈 시간</h2>
+    <div class="days" id="days"></div>
+    <div class="times" id="times"></div>
+    <p class="note">샘플 화면입니다. 실제 사이트에서는 네이버 예약 등 매장이 쓰는 예약 링크로 연결됩니다.</p>
+  </div>
+</div></section>
+
+<section id="visit"><div class="wrap info">
+  <div>
+    <div class="k serif" style="color:var(--gold);letter-spacing:.3em;font-size:.8rem">VISIT</div>
+    <h2 style="margin-bottom:24px">오시는 길</h2>
+    <dl>
+      <dt>주소</dt><dd>가상시 결로 7, 2층 (샘플용 가상 주소)</dd>
+      <dt>영업</dt><dd>화–일 11:00 – 20:00 · 월요일 휴무</dd>
+      <dt>예약</dt><dd>100% 예약제로 운영합니다</dd>
+      <dt>주차</dt><dd>인근 공영주차장 1시간 지원</dd>
+    </dl>
+  </div>
+  <div class="map">지도 자리<br><small>실제 사이트에는 네이버·카카오 지도가 들어갑니다</small></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">GYEOL HAIR · 이 사이트는 웹사이트 제작 포트폴리오를 위해 만든 가상의 샘플입니다. 매장명, 인물, 주소, 가격은 모두 실제와 관계없습니다.</div></footer>
+
+<script>
+const MENU = {
+  "CUT":[["여성 커트","샴푸, 드라이 포함","35,000"],["남성 커트","샴푸, 다운펌 별도","25,000"],["앞머리 커트","","10,000"]],
+  "PERM":[["빌드 펌","커트 포함","120,000~"],["셋팅 펌","커트 포함","150,000~"],["남성 다운펌","","30,000"]],
+  "COLOR":[["전체 염색","톤 다운, 브라운 계열","90,000~"],["뿌리 염색","3cm 이내","55,000"],["두피 클리닉","","40,000"]]
+};
+document.getElementById("menu-list").innerHTML = Object.entries(MENU).map(([c,items]) =>
+  `<div class="cat serif">${c}</div>` + items.map(([n,d,p]) =>
+    `<div class="item"><div>${n}${d?`<small>${d}</small>`:""}</div><em>${p}원</em></div>`).join("")
+).join("");
+
+const HOURS = ["11:00","12:30","14:00","15:30","17:00","18:30"];
+const names = ["일","월","화","수","목","금","토"];
+const daysEl = document.getElementById("days"), timesEl = document.getElementById("times");
+function seed(n){ return (Math.sin(n*99.1)*10000) % 1; }
+function showDay(d, btn){
+  [...daysEl.children].forEach(b=>b.classList.remove("on")); btn.classList.add("on");
+  timesEl.innerHTML = HOURS.map((h,i)=>{
+    const full = Math.abs(seed(d.getDate()*7+i)) < .45;
+    return `<span class="time ${full?'full':'open'}">${h}</span>`;
+  }).join("");
+}
+const today = new Date();
+for(let i=0;i<7;i++){
+  const d = new Date(today); d.setDate(today.getDate()+i);
+  const b = document.createElement("button");
+  b.className = "day"; b.innerHTML = `<small>${names[d.getDay()]}</small>${d.getMonth()+1}/${d.getDate()}`;
+  if (d.getDay()===1) { b.disabled = true; b.title = "휴무"; }
+  else b.onclick = () => showDay(d, b);
+  daysEl.appendChild(b);
+}
+const first = [...daysEl.children].find(b=>!b.disabled); first.click();
+</script>
+</body>
+</html>
