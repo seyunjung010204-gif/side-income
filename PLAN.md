@@ -32,5 +32,6 @@ Claude가 결과물을 만들고, 사람(명의자)은 판매 채널 계정과 �
 - [x] 데모 사이트 배포: https://sodam-landing-demo.vercel.app
 - [ ] 크몽 서비스 등록
 - [x] 업종별 샘플 추가: 학원 https://hangyeol-math-sample.vercel.app , 미용실 https://gyeol-hair-sample.vercel.app
+- [x] 매경 AladdinX AI 창업경진대회 신청 (잇사이트, 2026-12-07) → 1차 제작 01-04 시작, 01-08까지 제출
 - [ ] 첫 주문
 - [ ] 월 30만 원
