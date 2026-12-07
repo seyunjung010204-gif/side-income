@@ -9,4 +9,4 @@ Claude와 함께 운영하는 부업 프로젝트입니다. 전략과 진행 상
 - `tools/ledger.py` — 수익 장부 (재투자 10%, 기부 5% 자동 계산)
 
 ## 템플릿 미리보기
-`templates/landing-kr/index.html` 파일을 브라우저로 열면 됩니다.
+라이브 데모: https://sodam-landing-demo.vercel.app
